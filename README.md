@@ -1,4 +1,4 @@
--# oui je sais faut que je l’update
+oui je sais faut que je l’update
 # Spynot
 
 Un bot Discord qui surveille Pronote et envoie automatiquement les nouvelles notes, les changements d’emploi du temps et les nouveaux devoirs dans un salon Discord.
